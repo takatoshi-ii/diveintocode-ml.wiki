@@ -4,6 +4,7 @@
 
 Signateで物体追跡のコンペで２位に入賞されたIRAFM-AIチームが採用していたPolyYOLOについて  
 Wikiにチュートリアルが詳細にまとめられていたので実際にやってみる。  
+<br>
 概要は以下のWikiに丁寧に分かりやすくまとめられているので(英語だけど)そちらも参考に。   
 (参照)[https://gitlab.com/irafm-ai/signate_3rd_ai_edge_competition/-/tree/master](https://gitlab.com/irafm-ai/signate_3rd_ai_edge_competition/-/tree/master)
 
@@ -14,7 +15,7 @@ PolyYOLOを用いたフローは以下の様になっている。
 ①入力動画をフレーム単位で静止画に切り出し  
 ②複数のPloy-YOLO検出器で学習(PolyYOLO a ～ e まで５つの検出器の学習が必要)  
 ③WBF(Weighted Box Fusion)でアンサンブル学習  
-④Refiner:検出境界を高精度化  
+④Refiner：検出境界を高精度化  
 ⑤クラス分類(自動車、歩行者 分類)  
 ⑥フレーム間オブジェクトの関連付け(追跡処理)  
 
